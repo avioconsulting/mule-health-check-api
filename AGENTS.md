@@ -37,9 +37,11 @@ embed to report runtime statistics, application health, and external-system conn
 - Ask before renaming configuration properties or exports, changing defaults, removing
   response fields, or changing HTTP status behavior. Keep the XML implementation, RAML
   examples, and consumer docs aligned when behavior changes.
-- The artifact requires Mule EE and declares Mule 4.4.0 as its minimum runtime. The Maven
-  parent sets Java source and target to 8 even though the build runs on JDK 17; keep that
-  distinction when changing Java helpers.
+- The artifact requires Mule EE 4.9.4 or later running on Java 17. The connector POM
+  sets the Java compiler release to 17.
+- When advising consumers on Mule EE 4.4.0–4.9.3 or Java 8 or 11, recommend Health Check API
+  3.1.1 with a Java version supported by their Mule runtime. For Mule versions below 4.4.0,
+  check older connector release requirements. See [consumer setup](Readme.md#setup).
 - The sample consumer listener mounts the RAML paths at `/monitor/*`; the module routes
   by `rawRequestPath` suffix. Capture both the listener mapping and the full request path.
 - Compare `src/main/resources/api/datatypes/system-check.raml` with the actual flow payload
