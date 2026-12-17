@@ -24,5 +24,6 @@
     "id": "mule",
     "attributes": {}
   },
-  "minMuleVersion": "4.4.0"
+  "minMuleVersion": "4.9.4",
+  "supportedJavaVersions": ["17"]
 }

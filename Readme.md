@@ -5,14 +5,19 @@ The  **Health Check API** is a XML connector implemented with the XML SDK. When 
 
 
 ## Setup
+
+The connector requires Mule Runtime **4.9.4 or later (Enterprise Edition)** running on **Java 17**.
+
+For Mule EE **4.4.0 through 4.9.3**, or if your Mule runtime runs on **Java 8 or 11**, use Health Check API **3.1.1** with a Java version supported by your Mule runtime. For Mule versions earlier than 4.4.0, check the requirements of older connector releases before choosing a version.
+
 ### Project Changes
 
-1. Add the maven dependency to the applications **pom.xml** file.  Make sure to use the latest version.
+1. Add the Maven dependency to your application's `pom.xml`, replacing `HEALTH_CHECK_VERSION` with a release compatible with your Mule runtime and Java version.
 ```
 <dependency>
     <groupId>com.avioconsulting.mule</groupId>
     <artifactId>mule-health-check-api</artifactId>
-    <version>3.0.0</version>
+    <version>HEALTH_CHECK_VERSION</version>
     <classifier>mule-plugin</classifier>
 </dependency>
 ```
@@ -76,7 +81,7 @@ The following resources will be added to the base URI of your application :
 - <base_uri>**/monitor/health/runtime** - retrieves just the JVM runtime information
 - <base_uri>**/monitor/health/app** - retrieves information about the application
 
-Sample response from `/monitor/health`:
+Historical sample response from `/monitor/health` (Mule 4.2.2 / Java 8). These sample versions do not reflect the current requirements of Mule EE 4.9.4 or later and Java 17.
 ```
 {
     "muleProperties": {

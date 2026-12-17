@@ -10,7 +10,7 @@
 
   <groupId>com.avioconsulting.mule</groupId>
   <artifactId>mule-health-check-api</artifactId>
-  <version>3.2.1-SNAPSHOT</version>
+  <version>3.3.0-SNAPSHOT</version>
   <packaging>mule-extension</packaging>
   <name>Mule Health Check API</name>
   <description>Mule Health Check API</description>
@@ -75,7 +75,8 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    <mule.version>4.4.0</mule.version>
+    <maven.compiler.release>17</maven.compiler.release>
+    <mule.version>4.9.4</mule.version>
     <mule.extensions.maven.plugin.version>1.10.0</mule.extensions.maven.plugin.version>
     <avio.logger.version>3.1.1</avio.logger.version>
     <munit.version>2.3.18</munit.version>

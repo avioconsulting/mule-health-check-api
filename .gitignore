@@ -48,3 +48,6 @@ target/
 velocity.log
 .classpath
 .project
+
+.flattened-pom.xml
+.idea
