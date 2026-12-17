@@ -16,7 +16,7 @@ jobs:
     uses: avioconsulting/shared-workflows/.github/workflows/maven-build.yml@main
     secrets: inherit
     with:
-      include-mule-ee-repo: true
+      include-avio-jfrog-repo: true
       java-version: 17
     #   java-distribution: adopt-hotspot
     #   java-version: 8
@@ -30,6 +30,7 @@ jobs:
     with:
       app-version: ${{ needs.Build-Maven.outputs.app-version }}
       publish-maven-central: true
+      include-avio-jfrog-repo: true
       java-version: 17
     #   java-distribution: adopt-hotspot
     #   java-version: 8
@@ -42,6 +43,7 @@ jobs:
     secrets: inherit
     with:
       app-version: ${{ needs.Build-Maven.outputs.app-version }}
+      include-avio-jfrog-repo: true
       java-version: 17
     #   java-distribution: adopt-hotspot
     #   java-version: 8
